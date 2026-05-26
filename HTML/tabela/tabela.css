@@ -1,0 +1,21 @@
+table {
+    width: 100%;
+    border-collapse: collapse;
+    /* Funde as bordas em uma só */
+  }
+
+  th, td {
+    border: 1px solid #000;
+    padding: 12px; /* Espaço interno */
+    text-align: center;
+    /* Borda sólida preta */
+  }
+
+  th {
+    background-color: #6B21A8;
+    color: white; /* Contraste */
+  }  
+
+  tr:nth-child(even) {
+    background-color: #F3E8FF;
+  }    
